@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Agencia digital en Los Andes y el Valle del Aconcagua. Páginas web, ecommerce, fotografía, correo corporativo y hosting administrado para negocios locales.">
+    <meta name="keywords" content="agencia digital Valle del Aconcagua, diseño web Los Andes, páginas web San Felipe, ecommerce, marketing digital, soporte web">
+    <meta name="author" content="Aconcagua Webs">
+    <meta name="robots" content="index, follow">
+    <title>Aconcagua Webs | Presencia digital para negocios icónicos del Valle</title>
+    <link rel="canonical" href="/">
+    <meta property="og:site_name" content="Aconcagua Webs">
+    <meta property="og:title" content="Aconcagua Webs | Presencia digital para negocios icónicos del Valle">
+    <meta property="og:description" content="Agencia digital en Los Andes y el Valle del Aconcagua: páginas web, ecommerce, fotografía y hosting administrado.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="aconcagua.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Aconcagua Webs | Presencia digital para negocios icónicos del Valle">
+    <meta name="twitter:description" content="Creamos sitios web profesionales, tiendas online y ofrecemos hosting y correo corporativo con soporte local.">
+    <meta name="twitter:image" content="aconcagua.jpg">
+    <!-- Google Fonts & CSS Reset moderno -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            "name": "Aconcagua Webs",
+            "url": "/",
+            "logo": "aconcagua.jpg",
+            "description": "Agencia digital en Los Andes y el Valle del Aconcagua. Páginas web, ecommerce, fotografía y hosting administrado.",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Los Andes",
+                "addressRegion": "Valle del Aconcagua",
+                "addressCountry": "CL"
+            },
+            "telephone": "+56912345678"
+        }
+        </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fefefe;
+            color: #111111;
+            line-height: 1.4;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        /* variables premium */
+        :root {
+            --gold: #ffffff;
+            --gold-light: #e0e0e0;
+            --dark: #000000;
+            --gray-900: #1a1a1a;
+            --gray-700: #404040;
+            --gray-100: #f5f5f5;
+            --white: #ffffff;
+            --shadow-sm: 0 10px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.05);
+            --shadow-md: 0 20px 25px -12px rgba(0,0,0,0.15);
+            --transition: all 0.3s cubic-bezier(0.2, 0, 0, 1);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Botones */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        .btn-primary {
+            background: var(--dark);
+            color: white;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-primary:hover {
+            background: #e0e0e0;
+            color: #000000;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 20px -10px rgba(0,0,0,0.3);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--dark);
+            background: transparent;
+            color: var(--dark);
+        }
+
+        .btn-outline:hover {
+            background: var(--dark);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .hero .btn-outline {
+            border-color: rgba(255, 255, 255, 0.6);
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .hero .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.2);
+            border-color: white;
+        }
+
+        .btn-gold {
+            background: var(--gold);
+            color: #000000;
+            border: 2px solid #000000;
+            font-weight: 700;
+        }
+
+        .btn-gold:hover {
+            background: #e0e0e0;
+            color: #000000;
+            transform: translateY(-3px);
+        }
+
+        /* headers */
+        h1, h2, h3 {
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .section {
+            padding: 5rem 0;
+        }
+
+        .section-subtitle {
+            color: #666666;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Hero background */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+            overflow: hidden;
+        }
+
+        .hero-bg-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="none"><defs><linearGradient id="grad1" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:rgba(0,0,0,0);stop-opacity:0" /><stop offset="70%" style="stop-color:rgba(0,0,0,0.3);stop-opacity:1" /></linearGradient></defs><path d="M0,600 L150,350 L300,500 L400,200 L550,400 L700,150 L850,350 L1000,100 L1200,400 L1200,800 L0,800 Z" fill="%23000000" opacity="0.6"/><path d="M0,700 L100,450 L250,600 L350,350 L500,550 L650,300 L800,500 L950,250 L1100,450 L1200,600 L1200,800 L0,800 Z" fill="%23111111" opacity="0.4"/></svg>');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: bottom center;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            color: white;
+            max-width: 900px;
+        }
+
+        .hero-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .hero-mountains-small {
+            font-size: 3rem;
+            opacity: 0.8;
+        }
+
+        .hero-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            color: #ffffff;
+            text-transform: uppercase;
+            margin: 0;
+            line-height: 1.1;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero-logo {
+            font-size: clamp(4rem, 15vw, 8rem);
+            margin-bottom: 1.5rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .hero-subtitle {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.25rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        /* Cards modernas */
+        .card-service, .plan-card, .support-card, .project-card, .testimonial-card {
+            background: var(--white);
+            border-radius: 28px;
+            padding: 1.8rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #f0f0f0;
+        }
+
+        .card-service:hover, .plan-card:hover, .support-card:hover, .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--gold-light);
+        }
+
+        .icon-wrapper {
+            font-size: 2rem;
+            color: #333333;
+            margin-bottom: 1.2rem;
+        }
+
+        .grid-3, .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin: 1rem 0 0.5rem;
+        }
+
+        .badge-premium {
+            background: #333333;
+            color: #ffffff;
+            font-size: 0.7rem;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 40px;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        /* testimonio */
+        .testimonial-card {
+            display: none;
+        }
+
+        /* footer */
+        footer {
+            background: #1a1a1a;
+            color: #999999;
+            padding: 3rem 0 2rem;
+        }
+
+        /* responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.5rem;
+            }
+            h2 {
+                font-size: 1.9rem;
+            }
+            .hero {
+                min-height: 100vh;
+                padding: 2rem 0;
+            }
+            .hero-header {
+                gap: 1rem;
+                margin-bottom: 1.5rem;
+            }
+            .hero-title {
+                font-size: 2rem;
+            }
+            .hero-logo {
+                font-size: 4rem;
+                margin-bottom: 1rem;
+            }
+            .hero-mountains-small {
+                font-size: 2rem;
+            }
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+            .btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+            .section {
+                padding: 3.5rem 0;
+            }
+        }
+
+        /* animaciones suaves */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .logo-cliente {
+            background: #f8f8f8;
+            padding: 0.6rem;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.18s ease;
+            cursor: pointer;
+            border: 1px solid #e6e6e6;
+            font-weight: 700;
+            color: #111111;
+            overflow: hidden;
+        }
+        .logo-cliente img {
+            max-width: 100%;
+            height: 120px;
+            width: auto;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+        .logo-cliente:hover {
+            border-color: #cccccc;
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+        /* modal proyecto */
+        .modal {
+            display: none;
+        }
+        </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content fade-up">
+        <div class="hero-header">
+            <h1 class="hero-title">Aconcagua Web</h1>
+        </div>
+        <img src="aconcagua.jpg" alt="Aconcagua" style="max-width: 300px; width: 100%; border-radius: 20px; margin-bottom: 1.5rem; box-shadow: 0 10px 40px rgba(0,0,0,0.3);">
+        <h1 style="font-family: 'Montserrat', sans-serif; font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 700; line-height: 1.3; color: white; margin-bottom: 1.5rem; max-width: 700px;">Creamos la presencia digital que tu negocio merece.</h1>
+        <p class="hero-subtitle" style="max-width: 700px;">En Aconcagua Webs ayudamos a negocios importantes del Valle del Aconcagua a destacar con páginas web profesionales, rápidas y modernas.</p>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+            <a href="#planes" class="btn btn-gold" style="padding: 14px 32px; font-weight: 700;" aria-label="Ver planes">Ver planes <i class="fas fa-arrow-right"></i></a>
+            <a href="#trabajos" class="btn btn-outline" style="border-color: rgba(255,255,255,0.5); color: white; padding: 14px 32px; font-weight: 700;" aria-label="Ver clientes">Ver trabajos <i class="fas fa-briefcase"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- QUÉ HACEMOS -->
+<section class="section" id="que-hacemos">
+    <div class="container">
+        <div class="fade-up">
+            <div class="section-subtitle">NOS ESPECIALIZAMOS</div>
+            <h2>¿Qué hacemos?</h2>
+            <p style="max-width: 800px; margin-bottom: 2.5rem; font-size: 1.1rem; color: #2c3e2f;">Nos enfocamos en negocios de calidad que quieren crecer, verse profesionales y destacar en internet. Creamos páginas web modernas, optimizadas y pensadas para generar confianza y clientes.</p>
+        </div>
+        <div class="grid-4">
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-laptop-code"></i></div><h3>Diseño Web Profesional</h3><p>Sitios a medida, velocidad y experiencia de usuario premium.</p></div>
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-store"></i></div><h3>Ecommerce</h3><p>Tiendas online potentes para vender 24/7.</p></div>
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-headset"></i></div><h3>Soporte y Mantención</h3><p>Actualización constante y seguridad garantizada.</p></div>
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-chart-line"></i></div><h3>Gestión Digital</h3><p>Estrategia en redes, contenido y presencia local.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- POR QUÉ UNA WEB (para gente no técnica) -->
+<section class="section" style="background: #ffffff;">
+    <div class="container">
+        <div class="fade-up"><div class="section-subtitle">¿POR QUÉ IMPORTA?</div><h2>¿Por qué tu negocio necesita una página web?</h2><p style="max-width:900px; color:#444;">Explicado simple: una página web permite que clientes te encuentren, conocer tus productos y reservar o comprar, incluso si no usan redes sociales. Nosotros lo hacemos fácil y claro por ti.</p></div>
+        <div class="grid-3" style="margin-top: 1.5rem; align-items: start;">
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-search"></i></div><h3>Ser encontrado</h3><p>Tu negocio aparece en Google cuando alguien busca lo que ofreces.</p></div>
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-hand-holding-dollar"></i></div><h3>Vender fácil</h3><p>Los clientes pueden ver productos, precios y contactarte al instante.</p></div>
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-shield-alt"></i></div><h3>Confianza</h3><p>Una web profesional da seguridad a clientes que no conocen tu tienda.</p></div>
+        </div>
+        <div style="text-align:center; margin-top:1rem; color:#666;">No necesitas saber de tecnología — nosotros nos encargamos de todo.</div>
+    </div>
+</section>
+
+<!-- PLANES WEB -->
+<section class="section" id="planes" style="background: var(--gray-100);">
+    <div class="container">
+        <div class="fade-up"><div class="section-subtitle">SOLUCIONES A MEDIDA</div><h2>Planes Web</h2><p>Elige el plan que impulsará tu negocio en el Valle del Aconcagua.</p></div>
+        <div class="grid-3" style="margin-top: 2rem;">
+            <div class="plan-card fade-up"><h3>Landing Page</h3><p>Ideal para presentación profesional y captación.</p><div class="price">Desde $299.000</div><ul style="margin:1rem 0; list-style: none;"><li>✓ Página simple y profesional</li><li>✓ WhatsApp directo</li><li>✓ Responsive + SEO básico</li></ul><a href="#" class="btn btn-outline cotizar" aria-label="Cotizar Landing Page">Cotizar <i class="fab fa-whatsapp"></i></a></div>
+            <div class="plan-card fade-up"><h3>Web Corporativa</h3><p>Varias secciones, servicios, galería, blog.</p><div class="price">Desde $499.000</div><ul style="margin:1rem 0; list-style: none;"><li>✓ Formulario contacto</li><li>✓ Redes sociales integradas</li><li>✓ Panel administrador</li></ul><a href="#" class="btn btn-outline cotizar" aria-label="Cotizar Web Corporativa">Cotizar <i class="fab fa-whatsapp"></i></a></div>
+            <div class="plan-card fade-up" style="border-top: 4px solid #333333;"><div class="badge-premium">MÁS VENDIDO</div><h3>Ecommerce</h3><p>Catálogo, carrito, pagos online y stock.</p><div class="price">Desde $899.000</div><ul style="margin:1rem 0; list-style: none;"><li>✓ Panel administrador avanzado</li><li>✓ Gestión de stock</li><li>✓ Integración pagos</li></ul><a href="#" class="btn btn-primary cotizar">Cotizar proyecto <i class="fab fa-whatsapp"></i></a></div>
+            <div class="plan-card fade-up"><h3>Web + Ventas WhatsApp</h3><p>Catálogo visual conectado a WhatsApp.</p><div class="price">Desde $399.000</div><ul><li>✓ Productos a WhatsApp Business</li><li>✓ Fácil administración local</li><li>✓ Ideal para pymes del Valle</li></ul><a href="#" class="btn btn-outline cotizar">Cotizar <i class="fab fa-whatsapp"></i></a></div>
+        </div>
+        <div class="fade-up" style="text-align: center; margin-top: 2rem;"><a href="#" class="btn btn-gold cotizar" style="padding: 12px 32px;">Cotizar proyecto personalizado <i class="fab fa-whatsapp"></i></a></div>
+    </div>
+</section>
+
+<!-- PLANES DE SOPORTE Y MANTENCIÓN -->
+<section class="section">
+    <div class="container">
+        <div class="fade-up"><div class="section-subtitle">TRANQUILIDAD GARANTIZADA</div><h2>Soporte y Mantención</h2><p>Todos nuestros proyectos incluyen respaldo continuo. Aseguramos estabilidad, velocidad y funcionamiento.</p></div>
+        <div class="grid-2" style="margin-top: 2rem;">
+            <div class="support-card fade-up"><h3><i class="fas fa-shield-alt"></i> Mantención Básica</h3><div class="price">desde $10.000 <span style="font-size:1rem;">CLP/mes</span></div><ul><li>✔ Actualizaciones de seguridad</li><li>✔ Corrección de errores</li><li>✔ Respaldo semanal</li><li>✔ Monitoreo básico</li></ul></div>
+            <div class="support-card fade-up" style="background: #ffffff;"><h3><i class="fas fa-crown"></i> Mantención Ecommerce</h3><div class="price">desde $39.000 CLP/mes</div><ul><li>✔ Gestión de productos / stock</li><li>✔ Soporte prioritario 24/7</li><li>✔ Optimización de rendimiento</li><li>✔ Monitoreo constante + copias</li></ul></div>
+        </div>
+    </div>
+</section>
+
+<!-- CLIENTES -->
+<section class="section" id="trabajos" style="background: var(--gray-100);">
+    <div class="container">
+        <div class="fade-up"><div class="section-subtitle">EMPRESAS QUE CONFÍAN EN NOSOTROS</div><h2>Clientes</h2><p>Negocios exitosos del Valle del Aconcagua que ya tienen su presencia digital profesional.</p></div>
+        <div class="grid-3" style="margin-bottom: 2rem;">
+            <div class="logo-cliente fade-up" style="font-size: 1.1rem; font-weight: 700; color: #333;">kuroneko.cl</div>
+            <div class="logo-cliente fade-up" style="font-size: 1.1rem; font-weight: 700; color: #d35400;">golosita.cl</div>
+            <div class="logo-cliente fade-up" style="font-size: 1.1rem; font-weight: 700; color: #8b4513;">relojeriajoyeriazh.cl</div>
+            <div class="logo-cliente fade-up" style="font-size: 1.1rem; font-weight: 700; color: #e91e63;">floresterialapampa.cl</div>
+            <div class="logo-cliente fade-up" style="font-size: 1.1rem; font-weight: 700; color: #9c27b0;">salonamanas.cl</div>
+            <div class="logo-cliente fade-up" style="font-size: 1.1rem; font-weight: 700; color: #f57c00;">underboard.cl</div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICIOS DIGITALES Y REDES SOCIALES -->
+<section class="section">
+    <div class="container">
+        <div class="fade-up"><div class="section-subtitle">360° DIGITAL</div><h2>Servicios complementarios</h2><p>Potenciamos tu marca más allá del sitio web.</p></div>
+        <div class="grid-4">
+            <div class="card-service"><i class="fas fa-camera icon-wrapper"></i><h4>Fotografía de productos</h4></div>
+            <div class="card-service"><i class="fab fa-instagram icon-wrapper"></i><h4>Manejo redes sociales</h4><p style="color:#555;">Publicaciones pensadas para generar visitas a tu web y captar clientes locales.</p></div>
+            <div class="card-service"><i class="fas fa-pen-fancy icon-wrapper"></i><h4>Creación de contenido</h4><p style="color:#555;">Textos y fotos que cuentan la historia de tu negocio y convierten visitantes en clientes.</p></div>
+            <div class="card-service"><i class="fas fa-envelope icon-wrapper"></i><h4>Correo Corporativo</h4><p style="color:#555;">Correo con tu dominio, configuración IMAP/SMTP, alias y redirecciones. Soporte para configurar en móviles y PC.</p></div>
+            <div class="card-service"><i class="fab fa-youtube icon-wrapper"></i><h4>Administración YouTube</h4></div>
+            <div class="card-service"><i class="fas fa-chart-simple icon-wrapper"></i><h4>Estrategia digital local</h4></div>
+            <div class="card-service"><i class="fab fa-google icon-wrapper"></i><h4>Optimización Google Perfil</h4></div>
+            <div class="card-service"><i class="fas fa-paintbrush-pencil icon-wrapper"></i><h4>Diseño de publicaciones</h4></div>
+        </div>
+    </div>
+</section>
+
+<!-- HOSTING Y CORREO PROFESIONAL -->
+<section class="section" style="background: var(--gray-100);">
+    <div class="container">
+        <div class="fade-up"><div class="section-subtitle">INFRAESTRUCTURA</div><h2>Hosting y Correo profesional</h2><p style="max-width:900px; color:#444;">Ofrecemos servidores administrados con SSL automático, backups diarios, monitoreo 24/7, protección DDoS opcional y CDN para entregar tu sitio rápido en Chile y el mundo. Además configuramos correo con tu dominio (alias, Webmail, y soporte IMAP/SMTP), copias de seguridad de correo y migraciones.</p></div>
+        <div class="grid-3" style="margin-top:1.5rem;">
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-server"></i></div><h3>Servidor administrado</h3><p style="color:#555;">Actualizaciones, seguridad, y optimización de rendimiento por nosotros.</p></div>
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-shield-alt"></i></div><h3>Backups & SSL</h3><p style="color:#555;">Respaldos diarios y certificados SSL renovados automáticamente.</p></div>
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-envelope-open-text"></i></div><h3>Correo con dominio</h3><p style="color:#555;">Cuentas de correo profesionales, configuración móvil y soporte técnico.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- QUÉ INCLUYE NUESTRO SERVICIO -->
+<section class="section" style="background: white;">
+    <div class="container">
+        <div class="fade-up"><div class="section-subtitle">TODO INCLUIDO</div><h2>¿Qué incluye tu página web?</h2><p>Nuestros servicios están diseñados para potenciar tu negocio de manera integral.</p></div>
+        <div class="grid-3" style="margin-top: 2rem;">
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-camera"></i></div><h3>Fotografía a Alta Calidad</h3><p>Capturamos la esencia de tu local y productos con fotografía profesional de alta resolución.</p></div>
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-book"></i></div><h3>Historia de tu Tienda</h3><p>Plasmamos la historia y valores de tu negocio para conectar emocionalmente con tus clientes.</p></div>
+            <div class="card-service fade-up"><div class="icon-wrapper"><i class="fas fa-lightbulb"></i></div><h3>Tu Idea a la Realidad</h3><p>Escuchamos tu visión y la transformamos en una presencia digital exacta a tu comodidad.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- MINI SOBRE NOSOTROS -->
+<section class="section" style="background: #f5f5f5;">
+    <div class="container">
+        <div class="fade-up" style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <div class="section-subtitle">NUESTRO VIAJE</div>
+            <h2>Sobre Nosotros</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; color: #555;">Hace 2 años iniciamos nuestro viaje en el mundo digital, creando páginas web para negocios locales del Valle del Aconcagua. Hoy, después de trabajar con decenas de clientes exitosos, estamos dando el salto más profesional. Con más experiencia, mejor tecnología y una visión clara: hacer que cada negocio brille en internet.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="section" style="background: #1a1a1a; color: white; text-align: center;">
+    <div class="container">
+        <h2 style="color: white;">Tu negocio ya tiene calidad. Ahora necesita una presencia digital a la altura.</h2>
+        <a href="#" id="whatsappCta" class="btn btn-gold" style="margin-top: 1.5rem; padding: 14px 38px; font-size: 1.1rem;"><i class="fab fa-whatsapp"></i> Hablemos por WhatsApp</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem;">
+            <div><h3 style="color: #ffffff; font-weight: 700;">Aconcagua Webs</h3><p style="margin: 0.5rem 0;">Agencia digital para negocios icónicos del Valle del Aconcagua.</p><div style="margin-top:1rem; font-size: 1.3rem; gap: 1rem; display: flex;"><i class="fab fa-instagram"></i> <i class="fab fa-facebook"></i> <i class="fab fa-linkedin"></i> <i class="fab fa-whatsapp"></i></div></div>
+            <div><h4>Enlaces</h4><ul style="list-style:none;"><li><a href="#">Inicio</a></li><li><a href="#planes">Planes</a></li><li><a href="#trabajos">Clientes</a></li><li><a href="#que-hacemos">Servicios</a></li></ul></div>
+            <div><h4>Contacto</h4><p><i class="fab fa-whatsapp"></i> +56 9 1234 5678</p><p><i class="far fa-envelope"></i> <a href="mailto:contacto@aconcaguawebs.cl">contacto@aconcaguawebs.cl</a> — Ofrecemos correo profesional con tu dominio</p><p>Los Andes / San Felipe / Valle del Aconcagua</p></div>
+        </div>
+        <hr style="margin: 2rem 0 1rem; border-color:#2c3e2f;"><p style="text-align: center;">© 2025 Aconcagua Webs — Presencia digital seria y moderna para negocios con legado.</p>
+    </div>
+</footer>
+
+<script>
+    // scroll reveal
+    const fades = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting) entry.target.classList.add('visible');
+        });
+    }, { threshold: 0.1 });
+    fades.forEach(el => observer.observe(el));
+
+    // Cotizar + whatsapp unificado
+    const cotizarBtns = document.querySelectorAll('.cotizar');
+    const whatsappCta = document.getElementById('whatsappCta');
+    const phoneNumber = "56912345678";   // Número de ejemplo (cámbialo)
+    const defaultMsg = "Hola Aconcagua Webs, quiero cotizar un proyecto digital para mi negocio.";
+    const whatsappLink = (msg) => `https://wa.me/${phoneNumber}?text=${encodeURIComponent(msg)}`;
+    
+    function abrirWhatsapp(mensaje = defaultMsg) {
+        window.open(whatsappLink(mensaje), '_blank');
+    }
+    cotizarBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            abrirWhatsapp("Hola, me interesa recibir información y cotización de sus planes web y servicios digitales en el Valle del Aconcagua.");
+        });
+    });
+    whatsappCta.addEventListener('click', (e) => {
+        e.preventDefault();
+        abrirWhatsapp(defaultMsg);
+    });
+
+    // SEO local / smooth links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const hash = this.getAttribute('href');
+            if(hash === "#" || hash === "") return;
+            const target = document.querySelector(hash);
+            if(target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+
+    // Clientes: galería clicable (agrega thumbnails en carpeta clients/)
+    const clients = [
+        { name: 'kuroneko.cl', url: 'https://kuroneko.cl', img: 'clients/kuroneko.jpg' },
+        { name: 'golosita.cl', url: 'https://golosita.cl', img: 'clients/golosita.jpg' },
+        { name: 'relojeriajoyeriazh.cl', url: 'https://relojeriajoyeriazh.cl', img: 'clients/relojeriajoyeriazh.jpg' },
+        { name: 'floresterialapampa.cl', url: 'https://floresterialapampa.cl', img: 'clients/floresterialapampa.jpg' },
+        { name: 'salonamanas.cl', url: 'https://salonamanas.cl', img: 'clients/salonamanas.jpg' },
+        { name: 'underboard.cl', url: 'https://underboard.cl', img: 'clients/underboard.jpg' }
+    ];
+
+    function renderClients() {
+        const grid = document.querySelector('#trabajos .grid-3');
+        if(!grid) return;
+        grid.innerHTML = '';
+        clients.forEach(c => {
+            const a = document.createElement('a');
+            a.href = c.url;
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            a.className = 'logo-cliente fade-up';
+            a.style.textDecoration = 'none';
+            a.innerHTML = `<img src="${c.img}" alt="${c.name}" onerror="this.style.display='none'; this.parentElement.textContent='${c.name}';">`;
+            grid.appendChild(a);
+        });
+    }
+    renderClients();
+</script>
+</body>
+</html>

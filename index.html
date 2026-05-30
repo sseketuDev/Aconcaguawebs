@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aconcagua Webs — Diseño web profesional, ecommerce, correo corporativo y hosting seguro para negocios del Valle del Aconcagua. Presencia digital local con SEO y soporte de calidad.">
+<meta name="keywords" content="diseño web Los Andes, ecommerce San Felipe, correo corporativo, hosting web, SEO local, presencia digital Valle del Aconcagua">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aconcaguawebs.cl/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aconcaguawebs.cl/">
+<meta property="og:title" content="Aconcagua Webs — Presencia Digital Premium">
+<meta property="og:description" content="Creamos la presencia digital que tu negocio merece: webs, ecommerce, correo bajo tu dominio y hosting confiable para el Valle del Aconcagua.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Aconcagua Webs">
+<meta name="theme-color" content="#08122A">
+<title>Aconcagua Webs — Presencia Digital que Mereces</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Aconcagua Webs",
+  "url": "https://aconcaguawebs.cl/",
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "email": "contacto@aconcaguawebs.cl",
+      "areaServed": "CL",
+      "availableLanguage": ["es"]
+    }
+  ],
+  "service": {
+    "@type": "Service",
+    "name": "Diseño web profesional y hosting seguro",
+    "serviceType": "Desarrollo web, ecommerce, correo corporativo, SEO local, hosting gestionado",
+    "areaServed": "Valle del Aconcagua, Los Andes, San Felipe"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #08122A;
+    --navy-mid: #0D1B3E;
+    --navy-light: #152347;
+    --accent-green: #8FE05A;
+    --accent-teal: #2BD4C4;
+    --accent-mid: #5CDFAA;
+    --white: #F0F4FF;
+    --white-dim: rgba(240,244,255,0.7);
+    --white-faint: rgba(240,244,255,0.12);
+    --border: rgba(240,244,255,0.1);
+    --gold: #C9A84C;
+    --grad: linear-gradient(135deg, var(--accent-green) 0%, var(--accent-teal) 100%);
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'DM Sans', sans-serif;
+    --font-mono: 'Space Mono', monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--navy); }
+  ::-webkit-scrollbar-thumb { background: var(--accent-teal); border-radius: 3px; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    padding: 1rem 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    background: rgba(8,18,42,0); backdrop-filter: blur(0px);
+    transition: background 0.5s, backdrop-filter 0.5s, padding 0.4s;
+    border-bottom: 1px solid transparent;
+  }
+  nav.scrolled {
+    background: rgba(8,18,42,0.92);
+    backdrop-filter: blur(20px);
+    padding: 0.7rem 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo { font-weight: 700; font-size: 1.1rem; letter-spacing: 0.08em; color: var(--white); transition: opacity 0.3s; }
+  .nav-logo:hover { opacity: 0.8; }
+  .nav-logo a { color: inherit; text-decoration: none; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    color: var(--white-dim); text-decoration: none;
+    font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase;
+    font-weight: 500; transition: color 0.3s; display: flex; align-items: center;
+  }
+  .nav-links a:hover { color: var(--accent-teal); }
+  .nav-cta {
+    background: var(--grad); color: var(--navy) !important;
+    padding: 0.5rem 1.4rem; border-radius: 100px;
+    font-weight: 600 !important; transition: opacity 0.3s, transform 0.2s !important;
+  }
+  .nav-cta:hover { opacity: 0.85; transform: translateY(-1px); color: var(--navy) !important; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; }
+  .hamburger span { display: block; width: 26px; height: 2px; background: var(--white); border-radius: 2px; transition: all 0.3s; }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+    padding: 7rem 2rem 4rem;
+  }
+  .hero-bg {
+    position: absolute; inset: 0; z-index: 0;
+    background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(43,212,196,0.18) 0%, transparent 65%),
+                radial-gradient(ellipse 60% 50% at 90% 80%, rgba(143,224,90,0.12) 0%, transparent 60%),
+                var(--navy);
+  }
+  .hero-grid {
+    position: absolute; inset: 0; z-index: 0;
+    background-image: linear-gradient(rgba(240,244,255,0.04) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(240,244,255,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%);
+  }
+  .hero-glow {
+    position: absolute; width: 600px; height: 600px;
+    border-radius: 50%; z-index: 0;
+    background: radial-gradient(circle, rgba(43,212,196,0.15) 0%, transparent 70%);
+    top: 50%; left: 50%; transform: translate(-50%, -60%);
+    animation: pulse-glow 6s ease-in-out infinite;
+  }
+  @keyframes pulse-glow {
+    0%, 100% { transform: translate(-50%, -60%) scale(1); opacity: 0.8; }
+    50% { transform: translate(-50%, -60%) scale(1.15); opacity: 1; }
+  }
+
+  .hero-content {
+    position: relative; z-index: 2;
+    max-width: 860px; text-align: center;
+  }
+  .hero-logo {
+    width: 140px; height: auto; margin-bottom: 2.5rem;
+    animation: fadeInDown 0.8s ease forwards;
+    filter: drop-shadow(0 10px 30px rgba(43,212,196,0.2));
+    transition: transform 0.3s ease;
+  }
+  .hero-logo:hover {
+    transform: scale(1.05);
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-family: var(--font-mono); font-size: 0.75rem;
+    color: var(--accent-teal); letter-spacing: 0.15em; text-transform: uppercase;
+    border: 1px solid rgba(43,212,196,0.3); border-radius: 100px;
+    padding: 0.35rem 1rem; margin-bottom: 2rem;
+    animation: fadeInDown 0.8s ease forwards;
+  }
+  .hero-eyebrow::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-teal); animation: blink 2s infinite; }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.8rem, 6vw, 5.2rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin-bottom: 1.5rem;
+    animation: fadeInUp 0.8s 0.2s ease forwards; opacity: 0;
+  }
+  .hero-title em {
+    font-style: italic; font-weight: 300;
+    background: var(--grad);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero-subtitle {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: var(--white-dim); max-width: 640px; margin: 0 auto 2.5rem;
+    font-weight: 400; line-height: 1.8;
+    animation: fadeInUp 0.8s 0.4s ease forwards; opacity: 0;
+  }
+  .hero-actions {
+    display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+    animation: fadeInUp 0.8s 0.6s ease forwards; opacity: 0;
+  }
+  .btn-primary {
+    background: var(--grad);
+    color: var(--navy); font-weight: 700; font-size: 1rem;
+    padding: 1rem 2.2rem; border-radius: 100px;
+    text-decoration: none; border: none; cursor: pointer;
+    transition: transform 0.25s, box-shadow 0.25s, opacity 0.25s;
+    box-shadow: 0 8px 35px rgba(43,212,196,0.4);
+    letter-spacing: 0.01em;
+    display: inline-flex; align-items: center; gap: 0.6rem;
+  }
+  .btn-primary:hover { transform: translateY(-4px); box-shadow: 0 12px 50px rgba(43,212,196,0.6); opacity: 0.95; }
+  .btn-primary:active { transform: translateY(-2px); }
+  .btn-secondary {
+    background: rgba(43,212,196,0.1); color: var(--white);
+    padding: 1rem 2.2rem; border-radius: 100px;
+    border: 2px solid var(--accent-teal); font-size: 1rem;
+    text-decoration: none; cursor: pointer; font-weight: 600;
+    transition: border-color 0.3s, background 0.3s, transform 0.25s;
+    display: inline-flex; align-items: center; gap: 0.6rem;
+  }
+  .btn-secondary:hover {
+    border-color: var(--accent-green);
+    background: rgba(143,224,90,0.12);
+    transform: translateY(-4px);
+  }
+
+  @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* SECTIONS SHARED */
+  section { padding: 6rem 2rem; position: relative; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  .section-tag {
+    font-family: var(--font-mono); font-size: 0.72rem;
+    color: var(--accent-teal); letter-spacing: 0.2em; text-transform: uppercase;
+    margin-bottom: 0.8rem; display: block;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    font-weight: 700; line-height: 1.15; margin-bottom: 1.2rem;
+  }
+  .section-title em { font-style: italic; font-weight: 300; color: var(--accent-teal); }
+  .section-desc {
+    color: var(--white-dim); max-width: 580px;
+    font-size: 1.05rem; line-height: 1.75; font-weight: 300;
+  }
+  .divider {
+    width: 48px; height: 2px;
+    background: var(--grad); margin: 1.5rem 0;
+  }
+
+  /* SERVICES */
+  .what-we-do { background: var(--navy-mid); }
+  .what-header { margin-bottom: 4rem; }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+  .service-card {
+    background: var(--white-faint);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 2rem;
+    transition: transform 0.3s, border-color 0.3s, background 0.3s;
+    position: relative; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .service-card::before {
+    content: ""; position: absolute;
+    inset: 0; border-radius: 20px;
+    background: linear-gradient(135deg, rgba(43,212,196,0.08), rgba(143,224,90,0.05));
+    opacity: 0; transition: opacity 0.3s;
+  }
+  .service-card:hover { transform: translateY(-6px); border-color: rgba(43,212,196,0.4); }
+  .service-card:hover::before { opacity: 1; }
+  .service-icon {
+    width: 54px; height: 54px; border-radius: 16px;
+    background: linear-gradient(135deg, rgba(43,212,196,0.18), rgba(143,224,90,0.12));
+    margin-bottom: 1.4rem;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem;
+    color: var(--accent-teal);
+    transition: transform 0.3s;
+  }
+  .service-card:hover .service-icon {
+    transform: translateY(-4px);
+    color: var(--accent-green);
+  }
+  .service-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+  .service-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.5rem; font-weight: 600; margin-bottom: 0.6rem;
+  }
+  .service-card p { color: var(--white-dim); font-size: 0.92rem; line-height: 1.65; }
+
+  /* PLANES */
+  .plans-section { background: var(--navy); }
+  .plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.5rem; margin-top: 3.5rem;
+  }
+  .plan-card {
+    background: var(--white-faint);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 2.2rem;
+    position: relative; overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    display: flex; flex-direction: column;
+  }
+  .plan-card:hover { transform: translateY(-8px); border-color: rgba(43,212,196,0.3); box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+  .plan-card.featured {
+    border-color: rgba(43,212,196,0.6);
+    background: linear-gradient(160deg, rgba(43,212,196,0.12) 0%, rgba(143,224,90,0.06) 100%);
+    box-shadow: 0 0 60px rgba(43,212,196,0.15), inset 0 1px 0 rgba(43,212,196,0.3);
+  }
+  .plan-badge {
+    position: absolute; top: 1.5rem; right: 1.5rem;
+    background: var(--grad); color: var(--navy);
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
+    padding: 0.25rem 0.75rem; border-radius: 100px; text-transform: uppercase;
+  }
+  .plan-icon {
+    width: 56px; height: 56px; border-radius: 18px;
+    background: linear-gradient(135deg, rgba(43,212,196,0.18), rgba(143,224,90,0.12));
+    margin-bottom: 1rem;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.8rem;
+    color: var(--accent-teal);
+    transition: transform 0.3s, color 0.3s;
+  }
+  .plan-card:hover .plan-icon {
+    transform: translateY(-4px);
+    color: var(--accent-green);
+  }
+  .plan-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+  .plan-name {
+    font-family: var(--font-display);
+    font-size: 1.65rem; font-weight: 700; margin-bottom: 0.5rem;
+  }
+  .plan-tagline { font-size: 0.88rem; color: var(--white-dim); margin-bottom: 1.5rem; }
+  .plan-features { list-style: none; flex: 1; }
+  .plan-features li {
+    padding: 0.55rem 0; border-bottom: 1px solid var(--border);
+    font-size: 0.9rem; color: var(--white-dim);
+    display: flex; align-items: flex-start; gap: 0.6rem;
+  }
+  .plan-features li:last-child { border-bottom: none; }
+  .plan-features li::before { content: "✦"; color: var(--accent-teal); font-size: 0.65rem; margin-top: 0.25rem; flex-shrink: 0; }
+  .plan-cta { margin-top: 2rem; }
+
+  /* SOPORTE */
+  .support-section { background: var(--navy-mid); }
+  .support-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; margin-top: 3.5rem; }
+  .support-card {
+    border-radius: 24px; padding: 2.5rem;
+    border: 1px solid var(--border);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .support-card:hover { transform: translateY(-6px); box-shadow: 0 20px 60px rgba(0,0,0,0.25); }
+  .support-basic { background: var(--white-faint); }
+  .support-ecom {
+    background: linear-gradient(145deg, rgba(43,212,196,0.15), rgba(143,224,90,0.08));
+    border-color: rgba(43,212,196,0.4);
+    box-shadow: 0 0 40px rgba(43,212,196,0.12);
+  }
+  .support-label {
+    font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.15em;
+    color: var(--accent-teal); text-transform: uppercase; margin-bottom: 1rem;
+  }
+  .support-name {
+    font-family: var(--font-display); font-size: 2rem; font-weight: 700; margin-bottom: 0.3rem;
+  }
+  .support-price {
+    font-family: var(--font-display); font-size: 1.3rem; color: var(--accent-green);
+    margin-bottom: 1.5rem;
+  }
+  .support-features { list-style: none; }
+  .support-features li {
+    padding: 0.6rem 0; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 0.6rem;
+    font-size: 0.9rem; color: var(--white-dim);
+  }
+  .support-features li:last-child { border-bottom: none; }
+  .support-features li::before { content: "✔"; color: var(--accent-green); }
+
+  /* CLIENTES - SIN EMOJIS */
+  .clientes-section { background: var(--navy); }
+  .clients-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 3.5rem; }
+  .client-card {
+    display: flex; flex-direction: column;
+    background: var(--white-faint); border: 1px solid var(--border);
+    border-radius: 20px; padding: 0;
+    text-decoration: none; color: var(--white);
+    transition: transform 0.3s, border-color 0.3s, background 0.3s;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  .client-card:hover { transform: translateY(-4px); border-color: rgba(43,212,196,0.5); background: rgba(43,212,196,0.06); }
+  .client-thumb { width: 100%; min-height: 180px; background: #101a34; display: block; overflow: hidden; }
+  .client-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .client-info { padding: 1.4rem; display: flex; flex-direction: column; gap: 0.6rem; }
+  .client-domain { font-family: var(--font-mono); font-size: 0.98rem; letter-spacing: 0.04em; color: var(--white); font-weight: 700; }
+  .client-description { color: var(--white-dim); font-size: 0.92rem; line-height: 1.6; }
+  .client-arrow { color: var(--accent-teal); font-size: 1.4rem; opacity: 0; transition: opacity 0.3s, transform 0.3s; align-self: flex-end; }
+  .client-card:hover .client-arrow { opacity: 1; transform: translate(2px, -2px); }
+
+  /* DIGITAL SERVICES */
+  .digital-section { background: var(--navy-mid); }
+  .digital-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin-top: 3.5rem; }
+  .digital-item {
+    background: var(--white-faint);
+    border: 1px solid var(--border); border-radius: 16px;
+    padding: 1.5rem;
+    transition: transform 0.3s, border-color 0.3s;
+    text-align: center;
+    display: flex; flex-direction: column;
+    align-items: center;
+    min-height: 160px;
+  }
+  .digital-item:hover { transform: translateY(-4px); border-color: rgba(43,212,196,0.4); }
+  .digital-item-icon {
+    width: 48px; height: 48px; border-radius: 14px;
+    background: linear-gradient(135deg, rgba(43,212,196,0.18), rgba(143,224,90,0.12));
+    margin-bottom: 0.8rem;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem;
+    color: var(--accent-teal);
+    transition: transform 0.3s, color 0.3s;
+  }
+  .digital-item:hover .digital-item-icon {
+    transform: translateY(-3px);
+    color: var(--accent-green);
+  }
+  .digital-item-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+  .digital-item h4 { font-size: 0.9rem; font-weight: 600; line-height: 1.4; }
+
+  /* INCLUIDO */
+  .incluido-section { background: var(--navy-mid); }
+  .incluido-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 3.5rem; }
+  .incluido-card {
+    background: var(--white-faint); border: 1px solid var(--border);
+    border-radius: 24px; padding: 2.2rem; position: relative;
+    transition: transform 0.3s, border-color 0.3s; overflow: hidden;
+  }
+  .incluido-card:hover { transform: translateY(-6px); border-color: rgba(43,212,196,0.4); }
+  .incluido-num {
+    font-family: var(--font-display); font-size: 5rem; font-weight: 700;
+    position: absolute; top: -0.8rem; right: 1rem;
+    background: var(--grad); -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; background-clip: text;
+    opacity: 0.18; line-height: 1;
+  }
+  .incluido-icon {
+    width: 52px; height: 52px; border-radius: 16px;
+    background: linear-gradient(135deg, rgba(43,212,196,0.18), rgba(143,224,90,0.12));
+    margin-bottom: 1rem;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem;
+    color: var(--accent-teal);
+    transition: transform 0.3s, color 0.3s;
+  }
+  .incluido-card:hover .incluido-icon {
+    transform: translateY(-4px);
+    color: var(--accent-green);
+  }
+  .incluido-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+  .incluido-card h3 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin-bottom: 0.8rem; }
+  .incluido-card p { color: var(--white-dim); font-size: 0.92rem; line-height: 1.7; }
+
+  /* SOBRE NOSOTROS */
+  .about-section { background: var(--navy); }
+  .about-inner { display: grid; grid-template-columns: 1.3fr 1fr; gap: 4rem; align-items: center; }
+  .about-desc { color: var(--white-dim); font-size: 1rem; line-height: 1.8; font-weight: 300; }
+  .about-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1.5rem; }
+  .about-tag {
+    font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em;
+    padding: 0.3rem 0.9rem; border-radius: 100px; text-transform: uppercase;
+    border: 1px solid rgba(43,212,196,0.35); color: var(--accent-teal);
+  }
+  .about-visual { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .about-card {
+    background: var(--white-faint); border: 1px solid var(--border);
+    border-radius: 20px; padding: 1.8rem 1.2rem; text-align: center;
+    transition: transform 0.3s;
+  }
+  .about-card:hover { transform: translateY(-4px); }
+  .about-card-highlight {
+    grid-column: span 2;
+    background: linear-gradient(135deg, rgba(43,212,196,0.12), rgba(143,224,90,0.07));
+    border-color: rgba(43,212,196,0.35);
+  }
+  .about-card-num {
+    font-family: var(--font-display); font-size: 2.8rem; font-weight: 700;
+    background: var(--grad); -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; background-clip: text; line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+  .about-card-label { font-size: 0.8rem; color: var(--white-dim); line-height: 1.4; }
+
+  /* CTA FINAL */
+  .cta-section { background: var(--navy-mid); }
+  .cta-inner {
+    background: linear-gradient(135deg, rgba(43,212,196,0.12), rgba(143,224,90,0.07));
+    border: 1px solid rgba(43,212,196,0.25);
+    border-radius: 32px;
+    padding: 5rem 3rem;
+    text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .cta-inner::before {
+    content: "";
+    position: absolute; inset: -50%;
+    background: radial-gradient(ellipse at center, rgba(43,212,196,0.12) 0%, transparent 65%);
+    animation: rotate-glow 12s linear infinite;
+  }
+  @keyframes rotate-glow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  .cta-inner > * { position: relative; z-index: 1; }
+  .cta-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4.5vw, 3.8rem);
+    font-weight: 700; line-height: 1.2; margin-bottom: 1.2rem;
+  }
+  .cta-title em { font-style: italic; font-weight: 300; color: var(--accent-teal); }
+  .cta-sub { color: var(--white-dim); font-size: 1.1rem; max-width: 520px; margin: 0 auto 2.5rem; }
+  .btn-whatsapp {
+    display: inline-flex; align-items: center; gap: 0.8rem;
+    background: #25D366; color: white;
+    padding: 1.1rem 2.5rem; border-radius: 100px;
+    font-weight: 700; font-size: 1.1rem; text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s, opacity 0.3s;
+    box-shadow: 0 10px 40px rgba(37,211,102,0.45);
+    border: none; cursor: pointer;
+  }
+  .btn-whatsapp:hover { transform: translateY(-4px); box-shadow: 0 15px 60px rgba(37,211,102,0.65); opacity: 0.95; }
+  .btn-whatsapp:active { transform: translateY(-2px); }
+  .btn-whatsapp svg { width: 24px; height: 24px; }
+
+  /* FOOTER */
+  footer {
+    background: #050D1F;
+    border-top: 1px solid var(--border);
+    padding: 4rem 2rem 2rem;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr repeat(3, 1fr);
+    gap: 2.5rem; margin-bottom: 3rem;
+  }
+  .footer-tagline { font-size: 0.88rem; color: var(--white-dim); line-height: 1.65; max-width: 240px; }
+  .footer-socials { display: flex; gap: 0.8rem; margin-top: 1.4rem; }
+  .social-btn {
+    width: 38px; height: 38px; border-radius: 10px;
+    border: 1px solid var(--border); display: flex; align-items: center; justify-content: center;
+    color: var(--white-dim); text-decoration: none; font-size: 1rem;
+    transition: border-color 0.3s, color 0.3s, background 0.3s;
+  }
+  .social-btn:hover { border-color: var(--accent-teal); color: var(--accent-teal); background: rgba(43,212,196,0.1); }
+  .footer-col h5 { font-weight: 600; margin-bottom: 1.2rem; font-size: 0.9rem; letter-spacing: 0.05em; }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 0.6rem; }
+  .footer-col ul li a { color: var(--white-dim); text-decoration: none; font-size: 0.88rem; transition: color 0.3s; }
+  .footer-col ul li a:hover { color: var(--accent-teal); }
+  .footer-contact-item { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.6rem; font-size: 0.88rem; color: var(--white-dim); }
+  .footer-contact-item a { color: var(--white-dim); text-decoration: none; transition: color 0.3s; }
+  .footer-contact-item a:hover { color: var(--accent-teal); }
+  .footer-bottom {
+    padding-top: 2rem; border-top: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 1rem;
+  }
+  .footer-bottom p { font-size: 0.82rem; color: rgba(240,244,255,0.4); }
+
+  /* ANIMATIONS */
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+  .reveal-delay-5 { transition-delay: 0.5s; }
+  .reveal-delay-6 { transition-delay: 0.6s; }
+
+  /* MOBILE */
+  @media (max-width: 768px) {
+    nav { padding: 0.9rem 1.2rem; }
+    nav.scrolled { padding: 0.6rem 1.2rem; }
+    .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: rgba(8,18,42,0.98); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); padding: 1rem 0; z-index: 999; }
+    .nav-links.open { display: flex; }
+    .nav-links li { padding: 0.75rem 2rem; }
+    .hamburger { display: flex; }
+    .hero { padding: 6.5rem 1.5rem 3rem; }
+    .hero-logo { width: 110px; margin-bottom: 1.8rem; }
+    .hero-title { font-size: clamp(2.2rem, 5vw, 3.5rem); }
+    .btn-primary, .btn-secondary { padding: 0.9rem 1.8rem; font-size: 0.95rem; }
+    footer .footer-grid { grid-template-columns: 1fr 1fr; }
+    section { padding: 4rem 1.5rem; }
+    .cta-inner { padding: 3rem 1.5rem; }
+    .plans-grid, .services-grid { grid-template-columns: 1fr; }
+    .about-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+  }
+  @media (max-width: 480px) {
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero-actions { flex-direction: column; }
+    .btn-primary, .btn-secondary { width: 100%; }
+    .hero-title { font-size: clamp(2rem, 5vw, 2.8rem); }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <a href="#inicio">Aconcagua Webs</a>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#que-hacemos">Servicios</a></li>
+    <li><a href="#planes">Planes</a></li>
+    <li><a href="#clientes">Clientes</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="mailto:contacto@aconcaguawebs.cl" class="nav-cta">Correo profesional</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <img src="aconcagua.jpg" alt="Aconcagua Webs" class="hero-logo">
+    <div class="hero-eyebrow">Valle del Aconcagua · Los Andes · San Felipe</div>
+    <h1 class="hero-title">
+      La huella digital que tu negocio <em>necesita.</em>
+    </h1>
+    <p class="hero-subtitle">
+      Creamos presencia digital profesional para tiendas y negocios del Valle del Aconcagua: sitios web, ecommerce, correo corporativo y hosting seguro.
+    </p>
+    <div class="hero-actions">
+      <a href="#planes" class="btn-primary">Ver planes</a>
+      <a href="#clientes" class="btn-secondary">Ver clientes</a>
+    </div>
+  </div>
+</section>
+
+<!-- QUÉ HACEMOS -->
+<section class="what-we-do" id="que-hacemos">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">Servicios</span>
+      <h2 class="section-title">Soluciones digitales completas<br>para tu <em>negocio.</em></h2>
+      <div class="divider"></div>
+      <p class="section-desc">Ofrecemos todo lo que necesitas: diseño profesional, tiendas online, correo corporativo, hosting seguro y acompañamiento continuo.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/><path d="M7 12l3 3 5-5"/></svg>
+        </div>
+        <h3>Diseño Web Profesional</h3>
+        <p>Sitios a medida, optimizados para SEO y experiencia de usuario. Convierte visitantes en clientes con diseño que comunica.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+        </div>
+        <h3>Ecommerce</h3>
+        <p>Tiendas online completas con catálogo, carrito, pagos y panel administrativo. Vende las 24 horas del día.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22C6.48 22 2 17.52 2 12S6.48 2 12 2s10 4.48 10 10-4.48 10-10 10z"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3>Soporte y Mantención</h3>
+        <p>Tu sitio siempre actualizado, seguro y con rendimiento óptimo. Respaldo automático y atención directa cuando la necesites.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-4">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <h3>Gestión Digital y Redes</h3>
+        <p>Estrategia de contenido, manejo de redes sociales y presencia digital integral para posicionarte.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-5">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6h20"/></svg>
+        </div>
+        <h3>Correo Corporativo</h3>
+        <p>Correo personalizado bajo tu dominio para comunicar seguridad y profesionalismo desde el primer mensaje.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-6">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+        </div>
+        <h3>Hosting de Calidad</h3>
+        <p>Servidor rápido con SSL, backups automáticos y monitoreo activo. Tu sitio siempre disponible.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANES WEB -->
+<section class="plans-section" id="planes">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">Planes web</span>
+      <h2 class="section-title">Elige el plan<br>que tu negocio <em>necesita.</em></h2>
+      <div class="divider"></div>
+      <p class="section-desc">Desde una página simple hasta una tienda online completa. Todos incluyen hospedaje seguro, correo corporativo y soporte.</p>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card reveal reveal-delay-1">
+        <div class="plan-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9z"/><polyline points="13 2 13 9 20 9"/><line x1="12" y1="15" x2="12" y2="21"/><line x1="9" y1="18" x2="15" y2="18"/></svg>
+        </div>
+        <div class="plan-name">Landing Page</div>
+        <div class="plan-tagline">Presencia rápida y efectiva</div>
+        <ul class="plan-features">
+          <li>Página simple y profesional</li>
+          <li>Información completa del negocio</li>
+          <li>Botón directo a WhatsApp</li>
+          <li>Diseño responsive (móvil + PC)</li>
+          <li>SEO básico optimizado</li>
+          <li>Entrega en 7 días hábiles</li>
+        </ul>
+        <div class="plan-cta">
+          <a href="https://wa.me/56912345678?text=Hola,%20me%20interesa%20la%20Landing%20Page" class="btn-primary" style="width:100%;justify-content:center">Cotizar Ahora</a>
+        </div>
+      </div>
+
+      <div class="plan-card reveal reveal-delay-2">
+        <div class="plan-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M16 11c0-1.66-1.34-3-3-3s-3 1.34-3 3m8 0v7M7 12v6m10-9h-4m4 0v3"/></svg>
+        </div>
+        <div class="plan-name">Web Corporativa</div>
+        <div class="plan-tagline">Para negocios con historia</div>
+        <ul class="plan-features">
+          <li>Varias secciones a medida</li>
+          <li>Sección de servicios detallada</li>
+          <li>Galería de fotos/videos</li>
+          <li>Formulario de contacto</li>
+          <li>Integración con redes sociales</li>
+          <li>SEO avanzado local</li>
+        </ul>
+        <div class="plan-cta">
+          <a href="https://wa.me/56912345678?text=Hola,%20me%20interesa%20la%20Web%20Corporativa" class="btn-primary" style="width:100%;justify-content:center">Cotizar Ahora</a>
+        </div>
+      </div>
+
+      <div class="plan-card featured reveal reveal-delay-3">
+        <span class="plan-badge">Premium</span>
+        <div class="plan-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/><path d="M6 9h14M8 13h12"/></svg>
+        </div>
+        <div class="plan-name">Ecommerce</div>
+        <div class="plan-tagline">Tu tienda online premium</div>
+        <ul class="plan-features">
+          <li>Catálogo de productos completo</li>
+          <li>Carrito de compras integrado</li>
+          <li>Pagos online (Transbank, MP)</li>
+          <li>Panel de administración propio</li>
+          <li>Gestión de stock y pedidos</li>
+          <li>Reportes y estadísticas</li>
+          <li>SEO e-commerce avanzado</li>
+        </ul>
+        <div class="plan-cta">
+          <a href="https://wa.me/56912345678?text=Hola,%20me%20interesa%20el%20Ecommerce" class="btn-primary" style="width:100%;justify-content:center">Cotizar Ahora</a>
+        </div>
+      </div>
+
+      <div class="plan-card reveal reveal-delay-4">
+        <div class="plan-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/><circle cx="9" cy="10" r="1"/><circle cx="12" cy="10" r="1"/><circle cx="15" cy="10" r="1"/></svg>
+        </div>
+        <div class="plan-name">Web + WhatsApp</div>
+        <div class="plan-tagline">Ideal para negocios locales</div>
+        <ul class="plan-features">
+          <li>Catálogo visual de productos</li>
+          <li>Pedidos directo por WhatsApp</li>
+          <li>Ideal para negocios locales</li>
+          <li>Fácil administración propia</li>
+          <li>Diseño atractivo y moderno</li>
+          <li>Entrega rápida</li>
+        </ul>
+        <div class="plan-cta">
+          <a href="https://wa.me/56912345678?text=Hola,%20me%20interesa%20la%20Web%20con%20WhatsApp" class="btn-primary" style="width:100%;justify-content:center">Cotizar Ahora</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOPORTE Y MANTENCIÓN -->
+<section class="support-section" id="soporte">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">Planes de mantención</span>
+      <h2 class="section-title">Tu sitio, siempre<br><em>en óptimas condiciones.</em></h2>
+      <div class="divider"></div>
+      <p class="section-desc">Todos nuestros proyectos incluyen soporte y mantención mensual para asegurar estabilidad, velocidad y funcionamiento continuo.</p>
+    </div>
+    <div class="support-grid">
+      <div class="support-card support-basic reveal reveal-delay-1">
+        <div class="support-label">Mantención</div>
+        <div class="support-name">Plan Básico</div>
+        <div class="support-price">desde $10.000 CLP / mes</div>
+        <ul class="support-features">
+          <li>Hosting seguro con SSL</li>
+          <li>Correo corporativo bajo tu dominio</li>
+          <li>Actualizaciones del sitio</li>
+          <li>Seguridad y antivirus</li>
+          <li>Respaldo automático mensual</li>
+          <li>Soporte por WhatsApp</li>
+        </ul>
+      </div>
+      <div class="support-card support-ecom reveal reveal-delay-2">
+        <div class="support-label">Mantención Premium</div>
+        <div class="support-name">Plan Ecommerce</div>
+        <div class="support-price">Precio según proyecto</div>
+        <ul class="support-features">
+          <li>Servidor rápido con monitoreo 24/7</li>
+          <li>Correo personalizado ilimitado</li>
+          <li>Gestión de productos y stock</li>
+          <li>Soporte prioritario 24/7</li>
+          <li>Optimización de rendimiento</li>
+          <li>Reportes mensuales</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section class="clientes-section" id="clientes">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">Clientes</span>
+      <h2 class="section-title">Negocios que ya<br>transformaron su <em>presencia digital.</em></h2>
+      <div class="divider"></div>
+      <p class="section-desc">Tiendas, restaurantes, servicios y emprendimientos del Valle del Aconcagua que ahora venden, conectan y crecen online.</p>
+    </div>
+    <div class="clients-grid">
+      <a href="https://kuroneko.cl" target="_blank" class="client-card reveal reveal-delay-1" title="Ver kuroneko.cl">
+        <div class="client-thumb"><img src="clients/kuroneko.jpg" alt="Captura de kuroneko.cl"></div>
+        <div class="client-info">
+          <div class="client-domain">kuroneko.cl</div>
+          <p class="client-description">Tienda online de productos japoneses con catálogo integrado y respuesta directa para pedidos.</p>
+          <div class="client-arrow">↗</div>
+        </div>
+      </a>
+      <a href="https://golosita.cl" target="_blank" class="client-card reveal reveal-delay-2" title="Ver golosita.cl">
+        <div class="client-thumb"><img src="clients/golosita.jpg" alt="Captura de golosita.cl"></div>
+        <div class="client-info">
+          <div class="client-domain">golosita.cl</div>
+          <p class="client-description">Pastelería con catálogo visual de productos, promociones especiales y contacto rápido.</p>
+          <div class="client-arrow">↗</div>
+        </div>
+      </a>
+      <a href="https://relojeriajoyeriazh.cl" target="_blank" class="client-card reveal reveal-delay-3" title="Ver relojeriajoyeriazh.cl">
+        <div class="client-thumb"><img src="clients/relojeriajoyeriazh.jpg" alt="Captura de relojeriajoyeriazh.cl"></div>
+        <div class="client-info">
+          <div class="client-domain">relojeriajoyeriazh.cl</div>
+          <p class="client-description">Sitio para joyería y relojería con catálogo elegante y datos de contacto instantáneo.</p>
+          <div class="client-arrow">↗</div>
+        </div>
+      </a>
+      <a href="https://floresterialapampa.cl" target="_blank" class="client-card reveal reveal-delay-4" title="Ver floresterialapampa.cl">
+        <div class="client-thumb"><img src="clients/floresterialapampa.jpg" alt="Captura de floresterialapampa.cl"></div>
+        <div class="client-info">
+          <div class="client-domain">floresterialapampa.cl</div>
+          <p class="client-description">Floristería con catálogo de arreglos, envío local y diseño floral adaptado a su identidad.</p>
+          <div class="client-arrow">↗</div>
+        </div>
+      </a>
+      <a href="https://salonamanas.cl" target="_blank" class="client-card reveal reveal-delay-1" title="Ver salonamanas.cl">
+        <div class="client-thumb"><img src="clients/salonamanas.jpg" alt="Captura de salonamanas.cl"></div>
+        <div class="client-info">
+          <div class="client-domain">salonamanas.cl</div>
+          <p class="client-description">Sitio para salón de belleza con reservaciones ágiles, portafolio de servicios y atención al cliente.</p>
+          <div class="client-arrow">↗</div>
+        </div>
+      </a>
+      <a href="https://underboard.cl" target="_blank" class="client-card reveal reveal-delay-2" title="Ver underboard.cl">
+        <div class="client-thumb"><img src="clients/underboard.jpg" alt="Captura de underboard.cl"></div>
+        <div class="client-info">
+          <div class="client-domain">underboard.cl</div>
+          <p class="client-description">Landing page para marca deportiva con énfasis en catálogo visual y contacto directo para pedidos.</p>
+          <div class="client-arrow">↗</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS DIGITALES -->
+<section class="digital-section" id="digital">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">Servicios digitales</span>
+      <h2 class="section-title">Presencia digital <em>integral</em><br>más allá del sitio web.</h2>
+      <div class="divider"></div>
+      <p class="section-desc">Fotografía, contenido, redes sociales y correo corporativo. Todo para que tu negocio brille en todos los canales digitales.</p>
+    </div>
+    <div class="digital-grid">
+      <div class="digital-item reveal reveal-delay-1"><div class="digital-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg></div><h4>Fotografía de Productos</h4></div>
+      <div class="digital-item reveal reveal-delay-2"><div class="digital-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div><h4>Manejo de Redes Sociales</h4></div>
+      <div class="digital-item reveal reveal-delay-3"><div class="digital-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div><h4>Creación de Contenido</h4></div>
+      <div class="digital-item reveal reveal-delay-4"><div class="digital-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6h20"/></svg></div><h4>Correo Corporativo</h4></div>
+      <div class="digital-item reveal reveal-delay-1"><div class="digital-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Hosting Seguro</h4></div>
+      <div class="digital-item reveal reveal-delay-2"><div class="digital-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6-3 6 3v6a6 6 0 01-6 6 6 6 0 01-6-6V9"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/><path d="M12 17v2"/></svg></div><h4>Diseño de Publicaciones</h4></div>
+      <div class="digital-item reveal reveal-delay-3"><div class="digital-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><h4>Google Maps Local</h4></div>
+      <div class="digital-item reveal reveal-delay-4"><div class="digital-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 21H3V3h9V1H3a2 2 0 00-2 2v18a2 2 0 002 2h18a2 2 0 002-2v-9h-2v9z"/><polyline points="15 1 23 1 23 9"/><line x1="20" y1="11" x2="3" y2="3"/></svg></div><h4>Estrategia Digital Local</h4></div>
+    </div>
+  </div>
+</section>
+
+<!-- INCLUIDO -->
+<section class="incluido-section" id="incluido">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">¿Qué incluye?</span>
+      <h2 class="section-title">Cada proyecto,<br>una solución <em>completa.</em></h2>
+      <div class="divider"></div>
+      <p class="section-desc">No entregamos solo código. Incluimos hosting profesional, correo corporativo, respaldo continuo y acompañamiento total.</p>
+    </div>
+    <div class="incluido-grid">
+      <div class="incluido-card reveal reveal-delay-1">
+        <div class="incluido-num">01</div>
+        <div class="incluido-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+        <h3>Fotografía Profesional</h3>
+        <p>Visitamos tu local y capturamos fotos de alta calidad de tu espacio y productos. Imágenes reales que generan confianza.</p>
+      </div>
+      <div class="incluido-card reveal reveal-delay-2">
+        <div class="incluido-num">02</div>
+        <div class="incluido-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 016.5 17H9m0 0a2 2 0 012 2m-2-2a2 2 0 00-2 2m10-5h3m0 0a2 2 0 012 2v3.5A2.5 2.5 0 0117.5 23m0 0A2.5 2.5 0 0015 20.5m0 0h-3m0 0a2 2 0 00-2-2M9 5H6a2 2 0 00-2 2v3m6-8h3m0 0a2 2 0 012 2v3m0 0h3"/></svg></div>
+        <h3>Tu Historia, Plasmada</h3>
+        <p>Contamos la historia de tu negocio de manera auténtica y emocionante. Lo que te hace único, lo que te diferencia.</p>
+      </div>
+      <div class="incluido-card reveal reveal-delay-3">
+        <div class="incluido-num">03</div>
+        <div class="incluido-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6h20"/><path d="M12 9v8M8 13h8"/></svg></div>
+        <h3>Correo y Hosting Profesional</h3>
+        <p>Entrega completa: correo bajo tu dominio, servidor rápido, SSL y copias de seguridad. Todo para funcionar con calidad empresarial.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section class="about-section" id="nosotros">
+  <div class="container">
+    <div class="about-inner reveal">
+      <div class="about-text">
+        <span class="section-tag">Sobre nosotros</span>
+        <h2 class="section-title">Dos años construyendo<br>el futuro digital del<br><em>Valle del Aconcagua.</em></h2>
+        <div class="divider"></div>
+        <p class="about-desc">Empecé hace dos años creando páginas web para negocios locales, aprendiendo, mejorando y ganando la confianza de cada cliente. Hoy, con proyectos reales y resultados comprobados, doy el salto más profesional.</p>
+        <p class="about-desc" style="margin-top:1rem">Aconcagua Webs nace con una misión clara: que los mejores negocios del Valle tengan la presencia digital que merecen. Enfocado en tiendas y emprendimientos que necesitan crear su huella digital con tecnología de calidad.</p>
+        <div class="about-tags">
+          <span class="about-tag">Local</span>
+          <span class="about-tag">Comprometido</span>
+          <span class="about-tag">Profesional</span>
+          <span class="about-tag">En crecimiento</span>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="about-card">
+          <div class="about-card-num">2</div>
+          <div class="about-card-label">años de experiencia</div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-num">6+</div>
+          <div class="about-card-label">sitios lanzados</div>
+        </div>
+        <div class="about-card about-card-highlight">
+          <div class="about-card-num">∞</div>
+          <div class="about-card-label">compromiso con cada cliente</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-section" id="contacto">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <span class="section-tag" style="display:block;margin-bottom:1.5rem">¿Listo para crecer?</span>
+      <h2 class="cta-title">Tu negocio merece una presencia<br>digital <em>a la altura.</em></h2>
+      <p class="cta-sub">Hablemos sin compromiso sobre tu proyecto. Te ayudamos a elegir la solución perfecta para crecer online.</p>
+      <a href="https://wa.me/56912345678?text=Hola%20Aconcagua%20Webs!%20Quiero%20cotizar%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." class="btn-whatsapp">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.548 5.875L.057 23.997l6.304-1.654A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.373l-.36-.213-3.728.978 1.001-3.645-.233-.375A9.818 9.818 0 1112 21.818z"/></svg>
+        Hablemos por WhatsApp
+      </a>
+      <p style="margin-top:1.5rem;color:var(--white-dim);font-size:0.95rem;">También puedes escribir a <a href="mailto:contacto@aconcaguawebs.cl" style="color:var(--accent-teal);text-decoration:none;">contacto@aconcaguawebs.cl</a> para correo corporativo y consulta de hosting.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Aconcagua Webs</div>
+        <p class="footer-tagline">Presencia digital profesional para negocios del Valle del Aconcagua con correo, hosting y soporte de calidad.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/56912345678" class="social-btn" title="WhatsApp">💬</a>
+          <a href="https://instagram.com" class="social-btn" title="Instagram">📷</a>
+          <a href="https://facebook.com" class="social-btn" title="Facebook">f</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h5>Productos</h5>
+        <ul>
+          <li><a href="#planes">Landing Page</a></li>
+          <li><a href="#planes">Web Corporativa</a></li>
+          <li><a href="#planes">Ecommerce</a></li>
+          <li><a href="#planes">Web + WhatsApp</a></li>
+          <li><a href="#soporte">Mantención</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Empresa</h5>
+        <ul>
+          <li><a href="#que-hacemos">¿Qué hacemos?</a></li>
+          <li><a href="#clientes">Clientes</a></li>
+          <li><a href="#digital">Servicios digitales</a></li>
+          <li><a href="#nosotros">Sobre Nosotros</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <div class="footer-contact-item">
+          <strong>Teléfono</strong>
+          <a href="https://wa.me/56912345678">+56 9 1234 5678</a>
+        </div>
+        <div class="footer-contact-item">
+          <strong>Email</strong>
+          <a href="mailto:contacto@aconcaguawebs.cl">contacto@aconcaguawebs.cl</a>
+        </div>
+        <div class="footer-contact-item">
+          <strong>Ubicación</strong>
+          <span>Los Andes, V Región</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Aconcagua Webs. Todos los derechos reservados.</p>
+      <span>Hecho con <em>♥</em> en el Valle del Aconcagua</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) navbar.classList.add('scrolled');
+    else navbar.classList.remove('scrolled');
+  });
+
+  // Mobile menu
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+</script>
+</body>
+</html>

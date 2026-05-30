@@ -1,0 +1,11 @@
+{
+  "name": "aconcagua-thumbs",
+  "version": "1.0.0",
+  "description": "Genera miniaturas (thumbnails) de sitios clientes para Aconcagua Webs",
+  "scripts": {
+    "thumbnails": "node scripts/generate-client-thumbs.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
